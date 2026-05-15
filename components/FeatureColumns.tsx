@@ -1,6 +1,13 @@
 import { BookUser, Info, Search } from "lucide-react";
 import { features } from "@/content/landing";
 
+export type FeatureItem = {
+  title: string;
+  description: string;
+  tone: "light" | "medium" | "dark";
+  highlighted?: boolean;
+};
+
 const icons = [Search, Info, BookUser] as const;
 
 const toneClass = {

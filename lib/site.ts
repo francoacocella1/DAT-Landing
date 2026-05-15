@@ -7,6 +7,9 @@ export const siteUrls = {
     process.env.NEXT_PUBLIC_URL_START_PATIENT?.trim() || "#como-funciona",
   startSearch:
     process.env.NEXT_PUBLIC_URL_SEARCH?.trim() || "#como-funciona",
-  healthProfessional:
-    process.env.NEXT_PUBLIC_URL_HEALTH_PRO?.trim() || "#contacto",
+  healthProfessional: "/medicos",
+  proSignup:
+    process.env.NEXT_PUBLIC_URL_PRO_SIGNUP?.trim() ||
+    process.env.NEXT_PUBLIC_URL_HEALTH_PRO?.trim() ||
+    "#sumarme",
 } as const;

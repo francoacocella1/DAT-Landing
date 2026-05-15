@@ -1,7 +1,14 @@
+"use client";
+
 import Link from "next/link";
-import { footer, navLinks } from "@/content/landing";
+import { usePathname } from "next/navigation";
+import { footer } from "@/content/landing";
+import { getNavLinks } from "@/content/navigation";
 
 export function SiteFooter() {
+  const pathname = usePathname();
+  const navLinks = getNavLinks(pathname);
+
   return (
     <footer
       id="contacto"

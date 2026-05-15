@@ -8,14 +8,33 @@ import {
   AccordionTrigger,
 } from "@radix-ui/react-accordion";
 import { ChevronDown } from "lucide-react";
-import { faq } from "@/content/landing";
+import { faq as defaultFaq } from "@/content/landing";
 import { siteUrls } from "@/lib/site";
 import { CtaButton } from "./CtaButton";
 
-export function FaqSection() {
+type FaqItem = {
+  question: string;
+  answer: string;
+};
+
+type Props = {
+  id?: string;
+  title?: string;
+  items?: readonly FaqItem[];
+  cta?: string;
+  ctaHref?: string;
+};
+
+export function FaqSection({
+  id = "preguntas-frecuentes",
+  title = defaultFaq.title,
+  items = defaultFaq.items,
+  cta = defaultFaq.cta,
+  ctaHref = siteUrls.startSearch,
+}: Props) {
   return (
     <section
-      id="preguntas-frecuentes"
+      id={id}
       className="bg-dat-surface px-4 py-16 sm:px-6 sm:py-20 lg:px-8"
       aria-labelledby="faq-heading"
     >
@@ -24,7 +43,7 @@ export function FaqSection() {
           id="faq-heading"
           className="text-2xl font-bold tracking-tight text-dat-navy sm:text-3xl"
         >
-          {faq.title}
+          {title}
         </h2>
 
         <Accordion
@@ -33,7 +52,7 @@ export function FaqSection() {
           collapsible
           className="mt-8 divide-y divide-dat-muted/20 rounded-xl border border-dat-muted/15 bg-white"
         >
-          {faq.items.map((item, index) => (
+          {items.map((item, index) => (
             <AccordionItem
               key={item.question}
               value={`faq-${index}`}
@@ -56,7 +75,7 @@ export function FaqSection() {
         </Accordion>
 
         <div className="mt-10 flex justify-center">
-          <CtaButton href={siteUrls.startSearch}>{faq.cta}</CtaButton>
+          <CtaButton href={ctaHref}>{cta}</CtaButton>
         </div>
       </div>
     </section>

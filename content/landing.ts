@@ -1,21 +1,22 @@
+/** @deprecated Use patientNavLinks from @/content/navigation */
 export const navLinks = [
-  { href: "#inicio", label: "Inicio" },
-  { href: "#como-funciona", label: "Cómo funciona" },
-  { href: "#preguntas-frecuentes", label: "Preguntas Frecuentes" },
-  { href: "#medicos", label: "Médicos" },
-  { href: "#contacto", label: "Contacto" },
+  { href: "/#inicio", label: "Inicio" },
+  { href: "/#como-funciona", label: "Cómo funciona" },
+  { href: "/#preguntas-frecuentes", label: "Preguntas Frecuentes" },
+  { href: "/medicos", label: "Médicos" },
+  { href: "/#contacto", label: "Contacto" },
 ] as const;
 
 export const hero = {
-  title: "Encontrá profesionales de la salud, fácil y rápido",
+  title: "Especialistas de confianza, a la vuelta de tu casa",
   subtitle:
-    "Buscá por especialidad, obra social o ubicación y armá tu red de confianza con profesionales verificados, cuando los necesites.",
+    "Busca por especialidad o nombre, accede a datos de contacto directo y guarda a tus médicos favoritos en un solo lugar.",
   cta: "Comenzar",
 };
 
 export const valueProposition = {
-  title: "Tu círculo de salud y cuidado, siempre cerca",
-  body: "DAT te ayuda a conectar con los mejores profesionales para vos y tu familia. Encontrá información clara, turnos y seguimiento en un solo lugar, con un enfoque humano y cercano.",
+  title: "¿Cómo facilitamos tu cuidado?",
+  body: "En DAT, no solo te ayudamos a encontrar médicos; te ayudamos a construir tu propio equipo de salud. Conectamos tus necesidades con los profesionales más capacitados, optimizando tu tiempo y brindándote seguridad en cada paso.",
   cta: "Comenzar a buscar",
 };
 
@@ -23,24 +24,26 @@ export const features = [
   {
     title: "Búsquedas inteligentes",
     description:
-      "Filtrá por especialidad, cobertura y zona para ver opciones que realmente encajan con lo que necesitás.",
+      "Encontrá al especialista ideal filtrando por especialidad, por nombre o simplemente descubre quiénes están más cerca de ti.",
     tone: "light" as const,
   },
   {
     title: "Información completa",
     description:
-      "Perfiles con datos útiles para decidir con tranquilidad: formación, obras sociales y formas de contacto.",
+      "Conoce exactamente dónde atiende cada profesional y accede a sus datos de contacto actualizados para solicitar tu turno sin vueltas.",
     tone: "medium" as const,
   },
   {
     title: "Tu agenda personalizada",
     description:
-      "Guardá favoritos y organizá tus próximas consultas sin perder de vista tu historial de cuidado.",
+      "¿Encontraste al pediatra perfecto o a ese dermatólogo que tanto buscabas? Guárdalos en tus favoritos para tener su información siempre a mano, sin necesidad de volver a buscarlos.",
     tone: "dark" as const,
   },
 ];
 
 export const lifestyleCta = {
+  headline:
+    "Tu salud es prioridad. Encontrá, conectá y organizá tus consultas de la manera más simple.",
   cta: "Comenzar a buscar",
 };
 
@@ -51,27 +54,27 @@ export const faq = {
     {
       question: "¿Tiene costo?",
       answer:
-        "Usar DAT para buscar e informarte es gratuito para pacientes. Los honorarios de cada consulta dependen del profesional y de tu cobertura.",
+        "La plataforma cuenta con funcionalidades gratuitas para pacientes y profesionales. Próximamente se incorporarán opciones adicionales con beneficios extra.",
     },
     {
-      question: "¿Cómo elijo un profesional?",
+      question: "¿Para qué sirve crear una cuenta?",
       answer:
-        "Podés comparar especialidad, ubicación, obras sociales y reseñas. Cuando encuentres la opción adecuada, contactás o solicitás turno según lo que ofrezca ese perfil.",
+        "Crear una cuenta te permite guardar profesionales favoritos, acceder más rápido a tus búsquedas y personalizar tu experiencia dentro de la plataforma.",
     },
     {
-      question: "¿Mis datos están protegidos?",
+      question: "¿Puedo contactar o sacar turno con el médico?",
       answer:
-        "Tratamos tus datos con criterios de seguridad y confidencialidad acordes a buenas prácticas. Solo compartimos lo necesario para coordinar la atención.",
+        "La plataforma no gestiona turnos directamente. Te proporciona acceso a los links oficiales de solicitud de turnos de las distintas instituciones donde atiende el profesional, para que puedas acceder de forma rápida y directa.",
     },
     {
-      question: "¿Puedo usar mi obra social?",
+      question: "¿Los médicos están verificados?",
       answer:
-        "Sí. Filtrá por tu cobertura para ver profesionales que trabajen con tu prepaga u obra social, cuando esa información esté disponible.",
+        "Sí. Los profesionales registrados pasan por un proceso de validación de datos y matrícula para brindar mayor seguridad y confianza a los pacientes.",
     },
     {
-      question: "¿Está disponible en mi ciudad?",
+      question: "¿Cómo encuentro un médico según mi necesidad?",
       answer:
-        "Estamos expandiendo la red de profesionales. Si no encontrás resultados en tu zona, dejanos un mensaje y te avisamos cuando haya novedades.",
+        "Podés buscar profesionales según especialidad, ubicación, cobertura médica y otros filtros que te ayudarán a encontrar la mejor opción para vos.",
     },
   ],
 };

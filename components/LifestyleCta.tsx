@@ -6,7 +6,7 @@ import { CtaButton } from "./CtaButton";
 export function LifestyleCta() {
   return (
     <section
-      id="medicos"
+      id="buscar"
       className="relative min-h-[320px] overflow-hidden sm:min-h-[380px]"
       aria-label="Búsqueda desde casa"
     >
@@ -18,7 +18,10 @@ export function LifestyleCta() {
         className="object-cover object-[center_30%]"
       />
       <div className="absolute inset-0 bg-dat-navy/45" />
-      <div className="relative z-10 flex min-h-[320px] items-end justify-center px-4 pb-12 sm:min-h-[380px] sm:pb-16">
+      <div className="relative z-10 flex min-h-[320px] flex-col items-center justify-end gap-6 px-4 pb-12 text-center sm:min-h-[380px] sm:gap-8 sm:pb-16">
+        <p className="max-w-2xl text-lg font-semibold leading-snug text-white sm:text-xl lg:text-2xl">
+          {lifestyleCta.headline}
+        </p>
         <CtaButton href={siteUrls.startSearch} variant="primary" className="shadow-lg">
           {lifestyleCta.cta}
         </CtaButton>
